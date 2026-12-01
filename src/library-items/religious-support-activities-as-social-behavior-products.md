@@ -2,9 +2,15 @@
 layout: layouts/document-record.njk
 title: Religious Support Activities as Social Behavior Products
 subtitle: A Concept Paper
-description: Examines the application of social marketing concepts to Army
-  religious support activities, developing a conceptual framework for
-  identifying, evaluating, and assigning costs to chaplaincy activities.
+description: >-
+  Examines the application of social marketing concepts to Army religious
+  support activities, developing a conceptual framework for identifying,
+  evaluating, and assigning costs to chaplaincy activities.
+
+
+  Written ca. 1995 when serving as the Chief, Resource Management Branch, Office of the USAEUR Chaplain, Heidelberg, Germany. 
+
+  (USAEUR - United States Army Europe)
 permalink_base: military-chaplaincy
 permalink_slug: /social-behavior-products/
 permalink: /social-behavior-products.pdf/
