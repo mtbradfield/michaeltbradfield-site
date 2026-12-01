@@ -7,7 +7,7 @@ description: Examines the application of social marketing concepts to Army
   identifying, evaluating, and assigning costs to chaplaincy activities.
 permalink_base: military-chaplaincy
 permalink_slug: /social-behavior-products/
-permalink: /social-behavior-products/
+permalink: /social-behavior-products.pdf/
 form: working-paper
 level: working
 forms:
